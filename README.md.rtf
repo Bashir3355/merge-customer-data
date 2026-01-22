@@ -1,0 +1,34 @@
+Merging Customer Data for Market Analysis (In-Place Merge)
+
+DIAGRAM / FLOWCHART:
+- Include the PNG flowchart file in the repository (example name: flowchart.png).
+- The flowchart matches the algorithm that uses three pointers (i, j, k) and merges from the end.
+
+CLARIFYING QUESTIONS (ask before coding in an interview):
+1) Are customerData1 and customerData2 already sorted in non-decreasing order?
+2) Does customerData1 always have length m + n with the last n values as placeholders (0)?
+3) Should the merge be done in-place (modify customerData1) or can a new array be returned?
+4) Are duplicate customer IDs allowed, and should duplicates be kept? (Yes.)
+5) Are the trailing zeros placeholders only and not real customer IDs? (Yes.)
+
+TEST CASES:
+- Normal Cases:
+  - Both arrays contain values.
+  - Arrays contain duplicate values.
+  - Arrays have different sizes.
+- Edge Cases:
+  - customerData2 is empty.
+  - customerData1 has no valid elements (m = 0).
+  - All values in customerData2 are smaller than those in customerData1.
+
+TIME & SPACE COMPLEXITY:
+- Time Complexity: O(m + n)  
+  Each element from both arrays is processed once.
+- Space Complexity: O(1)  
+  The merge is done in-place without using extra memory.
+
+HOW TO RUN:
+- Open the project folder in VS Code.
+- Open the terminal.
+- Run the command:
+  python merge.py
